@@ -4,6 +4,13 @@ Este proyecto implementa un clasificador Bayes Ingenuo capaz de trabajar con var
 
 La interfaz fue desarrollada con `ipywidgets` y puede ejecutarse dentro de Jupyter Notebook o presentarse como aplicación interactiva mediante `Voila`.
 
+para subir cualquier cambio:
+git status
+git add .
+git commit -m "Actualizacion del proyecto"
+git push
+
+
 ---
 
 ## Funcionalidades principales
@@ -61,5 +68,6 @@ Para correrlo ocupas instalado todo eso en terminal:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn ipywidgets voila
 pip install voila ipywidgets jupyterlab_widgets 
+
 
 
