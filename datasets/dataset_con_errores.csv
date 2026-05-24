@@ -1,0 +1,6 @@
+edad,ingreso,ciudad,clase
+20.0,1000.0,Culiacan,A
+25.0,1500.0,Mazatlan,B
+,1200.0,Culiacan,A
+30.0,,,B
+35.0,2000.0,Mochis,

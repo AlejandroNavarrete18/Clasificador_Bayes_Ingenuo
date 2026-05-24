@@ -1,0 +1,6 @@
+edad,ingresos,deuda,historial_meses,empleo,vivienda,region,riesgo
+22,8000,7000,3,Temporal,Rentada,Norte,Alto
+25,9500,6500,5,Temporal,Rentada,Norte,Alto
+28,12000,6000,8,Independiente,Rentada,Centro,Alto
+31,15000,5500,12,Fijo,Familiar,Centro,Medio
+35,18000,5000,18,Fijo,Familiar,Sur,Medio

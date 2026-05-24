@@ -1,0 +1,6 @@
+island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex
+Dream,50.9,19.1,196.0,3550.0,Male
+Biscoe,49.3,15.7,217.0,5850.0,Male
+Biscoe,50.7,15.0,223.0,5550.0,Male
+Biscoe,47.5,14.0,212.0,4875.0,Female
+Torgersen,42.9,17.6,196.0,4700.0,Male
